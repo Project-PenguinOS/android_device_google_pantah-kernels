@@ -1,5 +1,11 @@
-# Pixel 7 / 7 Pro (pantah) kernel 6.12.93
+# Kalahari 6.18 kernel for Pixel 7 Pro (cheetah) and Pixel 7 (panther)
 
-- Kernel by Syd (sidharthify): prebuilt 6.12.93-android16-6-syd from yaap/device_google_pantah-kernel (seventeen)
-- google_bcl.ko rebuilt from sidharthify/android_kernel_google_gs201 (6.12-test, 0224ca015) with patches/bcl-no-gpu-clkdiv.patch
-- Fix: BCL no longer clock-divides the GPU on vdroop, avoiding Mali DATA_INVALID_FAULT freezes on worn batteries
+**Test branch.** Runs on the Pixel 7 Pro. Not booted on a Pixel 7 yet.
+
+- Version: `6.18.69-android17-5-Kalahari-砂漠-By-raj-tirtha`
+- Source: https://github.com/raj-tirtha/android_kernel_google_gs201/tree/6.18-test
+- 6.18 port by rchris494: https://xdaforums.com/t/pixel-7-pro-cheetah-stock-android-17-on-linux-6-18.4804576/
+- Credits for the other fixes are in the source README.
+
+`boot.img` has no security patch date of its own, so the ROM build adds the right one.
+`kernel-headers` comes from the 6.12 branch.
